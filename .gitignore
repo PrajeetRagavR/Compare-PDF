@@ -1,0 +1,16 @@
+# Environment variables
+.env
+venv/
+
+# Python-specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE-specific files (e.g., VS Code)
+.vscode/
+
+# Operating System files
+.DS_Store
+thumbs.db
