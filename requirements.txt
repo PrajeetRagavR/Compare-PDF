@@ -1,0 +1,15 @@
+fastapi
+PyMuPDF>=1.23.1 
+pdfplumber>=0.10.2 
+pandas>=2.1.0 
+numpy>=1.26.0 
+sentence-transformers>=2.2.2 
+chromadb>=0.4.5 
+Jinja2==3.1.6
+streamlit==1.26.0
+uvicorn==0.23.2
+langchain
+Pillow
+pytesseract
+reportlab
+python-multipart

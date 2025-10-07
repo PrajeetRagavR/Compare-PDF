@@ -1,0 +1,69 @@
+2025-09-29 10:43:12,636 INFO Text differences found: 136 lines.
+2025-09-29 10:43:12,636 INFO Table differences found: 0 pages with differences.
+2025-09-29 10:43:18,450 INFO Semantic similarity: 0.10
+2025-09-29 10:43:18,450 INFO 
+PDF Comparison Summary:
+
+Text Differences:
+  - Found 136 lines of text differences.
+
+Table Differences:
+  - No significant table differences found.
+
+Semantic Similarity:
+  - Semantic similarity score: 0.10 (0.0 = no similarity, 1.0 = identical).
+  - The documents have low semantic similarity.
+
+2025-09-29 10:43:18,461 ERROR Error during PDF comparison: must be real number, not str
+2025-09-29 10:45:43,639 INFO Text differences found: 457 lines.
+2025-09-29 10:45:43,682 INFO Table differences found: 2 pages with differences.
+2025-09-29 10:45:47,834 INFO Semantic similarity: 0.16
+2025-09-29 10:45:47,834 INFO 
+PDF Comparison Summary:
+
+Text Differences:
+  - Found 457 lines of text differences.
+
+Table Differences:
+  - Found 2 table differences across 2 pages.
+
+Semantic Similarity:
+  - Semantic similarity score: 0.16 (0.0 = no similarity, 1.0 = identical).
+  - The documents have low semantic similarity.
+
+2025-09-29 10:45:47,845 ERROR Error during PDF comparison: must be real number, not str
+2025-09-29 11:01:57,782 INFO Text differences found: 247 lines.
+2025-09-29 11:01:57,782 INFO Table differences found: 2 pages with differences.
+2025-09-29 11:02:03,359 INFO Semantic similarity: 0.92
+2025-09-29 11:02:03,359 INFO 
+PDF Comparison Summary:
+
+Text Differences:
+  - Found 247 lines of text differences.
+
+Table Differences:
+  - Found 2 table differences across 2 pages.
+
+Semantic Similarity:
+  - Semantic similarity score: 0.92 (0.0 = no similarity, 1.0 = identical).
+  - The documents are semantically very similar.
+
+2025-09-29 11:02:03,395 ERROR Error during PDF comparison: must be real number, not str
+2025-09-29 11:08:24,943 INFO Text differences found: 247 lines.
+2025-09-29 11:08:24,959 INFO Table differences found: 2 pages with differences.
+2025-09-29 11:08:34,805 INFO Semantic similarity: 0.92
+2025-09-29 11:08:34,805 INFO 
+PDF Comparison Summary:
+
+Text Differences:
+  - Found 247 lines of text differences.
+
+Table Differences:
+  - Found 2 table differences across 2 pages.
+
+Semantic Similarity:
+  - Semantic similarity score: 0.92 (0.0 = no similarity, 1.0 = identical).
+  - The documents are semantically very similar.
+
+2025-09-29 11:08:34,894 INFO HTML report generated at ./uploads\comparison_report_39470b1c-2f74-4367-a09f-cd77524111a5.html
+2025-09-29 11:08:34,939 INFO PDF report generated at ./uploads\comparison_report_39470b1c-2f74-4367-a09f-cd77524111a5.pdf

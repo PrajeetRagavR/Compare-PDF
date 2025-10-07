@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Comparison Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2, h3 { color: #333; }
+        .section { margin-bottom: 30px; padding: 15px; border: 1px solid #eee; border-radius: 5px; }
+        .diff-added { background-color: #e6ffe6; }
+        .diff-removed { background-color: #ffe6e6; }
+        .diff-changed { background-color: #e6e6ff; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        pre { background-color: #f4f4f4; padding: 10px; border-radius: 5px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>PDF Comparison Report</h1>
+
+    <div class="section">
+        <h2>Summary</h2>
+        <p><strong>Semantic Similarity:</strong> 0.92</p>
+    </div>
+
+    <div class="section">
+        <h2>Text Differences</h2>
+        
+            <pre>
+                
+                    
+                        <span class="diff-removed">--- original
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+++ revised
+</span>
+                    
+                
+                    
+                        @@ -6,23 +6,24 @@
+
+                    
+                
+                    
+                         Submission Date: August 8, 2025
+
+                    
+                
+                    
+                         Abstract
+
+                    
+                
+                    
+                         Modern parenting, characterized by dual-income households and busy lifestyles,
+
+                    
+                
+                    
+                        <span class="diff-removed">-presents a significant challenge in continuous and effective infant monitoring.
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-Traditional baby monitors offer limited functionality, often confined to basic audio or
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-visual feeds, leaving critical aspects of infant safety and well-being unaddressed. This
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+presents a significant challenge in continuous and effective infant monitoring. This
+</span>
+                    
+                
+                    
+                         report details the development of an innovative, AI-powered cradle monitoring system
+
+                    
+                
+                    
+                        <span class="diff-removed">-designed to address these shortcomings. The primary objective is to create a
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-multi-functional, intelligent platform that provides real-time, actionable alerts for cry
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-detection, hazardous object identification, and unsafe posture monitoring. Our
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-approach is centered on a modular AI-IoT architecture, leveraging advanced software
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-models and simulated inputs to create a robust, verifiable system. The project will
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-focus on the development and optimization of specialized vision models, YOLO(You
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-Only Look Once) models for cry classification and a pose estimation model for
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-posture analysis. A comprehensive literature review of over 25 papers has identified a
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-critical gap in the integration of these features into a single, cohesive, and
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-memory-efficient software system. This report outlines the proposed methodology, a
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-detailed system design with a focus on data flow, and an implementation plan guided
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-by lean management principles to ensure robust, real-time performance and user
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-satisfaction within a software-only scope.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+designed to address the shortcomings of traditional monitors. The primary objective is
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+to create a multi-functional, intelligent platform that provides real-time, actionable
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+alerts for cry detection, hazardous object identification, and unsafe posture
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+monitoring. Our approach is centered on a modular AI architecture, leveraging
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+advanced YOLO vision models and simulated inputs to create a robust, verifiable
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+system. This report outlines the implemented methodology, system design, and
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+preliminary results of our prototype, which has achieved a
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+mean Average Precision (mAP@.50) of 0.875 in posture detection tasks. The
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+findings demonstrate a significant step towards an integrated, resource-efficient
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+software system that enhances infant safety and parental peace of mind.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+A comprehensive literature review of over 25 papers has identified a critical gap in the
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+integration of these features into a single, cohesive, and memory-efficient software
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+system. This report outlines the proposed methodology, a detailed system design with
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+a focus on data flow, and an implementation plan guided by lean management
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+principles to ensure robust, real-time performance and user satisfaction within a
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+software-only scope.
+</span>
+                    
+                
+                    
+                         Table of contents
+
+                    
+                
+                    
+                         S.No Index Page Number
+
+                    
+                
+                    
+                         1 Introduction 1
+
+                    
+                
+                    
+                        @@ -37,7 +38,21 @@
+
+                    
+                
+                    
+                         4 System Design 8
+
+                    
+                
+                    
+                         4.1. Block Diagram and Data Flow 9
+
+                    
+                
+                    
+                         4.2. Functional Diagram Walkthrough 10
+
+                    
+                
+                    
+                        <span class="diff-removed">-5 References 11
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5 Implementation Details
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.1. Tech Stack and Environment
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.2. Module 1: Input Simulation (Streamlit UI)
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.3. Module 2: AI Model Hub
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.4. Module 3: Communication & Backend
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6 Preliminary Results & Analysis
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6.1 Quantitative Results
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6.2 Performance Analysis
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6.3 Qualitative Analysis (Confusion Matrix)
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+7 Challenges & Solutions
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+7.1 Challenges in Phase 1(till now)
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+7.2 Solutions provided
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+8 Work to be Completed
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+8.1 Phase 1 tasks
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+9 References 11
+</span>
+                    
+                
+                    
+                         1. Introduction
+
+                    
+                
+                    
+                         The market for baby monitoring products has evolved significantly in recent years,
+
+                    
+                
+                    
+                         driven by increasing parental concerns for infant safety and a demand for more
+
+                    
+                
+                    
+                        @@ -61,17 +76,15 @@
+
+                    
+                
+                    
+                         used globally
+
+                    
+                
+                    
+                         Our primary objective is to develop a robust, modular, and verifiable AI-IoT system
+
+                    
+                
+                    
+                         that can accurately and simultaneously perform the following functions:
+
+                    
+                
+                    
+                        <span class="diff-removed">-● Cry Detection and Interpretation: Analyze and classify infant cries from a
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-simulated audio stream to provide parents with context (e.g., hungry, tired, in
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-pain).
+</span>
+                    
+                
+                    
+                         ● Hazardous Object Identification: Employ computer vision on a simulated video
+
+                    
+                
+                    
+                         feed to detect and alert caregivers to foreign or unsafe items in the cradle.
+
+                    
+                
+                    
+                        <span class="diff-removed">-● Posture Monitoring: Continuously track the infant's sleeping position from a
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-simulated video stream and alert if a potentially dangerous posture is detected.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Posture Monitoring & Cry Detection: Continuously track the infant's sleeping
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+position from a simulated video stream and alert if a potentially dangerous
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+posture is detected.
+</span>
+                    
+                
+                    
+                         ● Environmental Sensing: Process simulated environmental data to provide
+
+                    
+                
+                    
+                         real-time alerts for factors such as temperature and moisture levels.
+
+                    
+                
+                    
+                        <span class="diff-removed">-● Custom Lullabies: Offer a mobile-connected feature to play customizable
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-lullabies based on detected events.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Custom Lullabies: Offer a mobile-connected feature to play lullabies based on
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+detected events.
+</span>
+                    
+                
+                    
+                         2. Literature Survey
+
+                    
+                
+                    
+                         This literature survey synthesizes findings from papers published in IEEE and ACM, to
+
+                    
+                
+                    
+                         build a theoretical foundation for the project.
+
+                    
+                
+                    
+                        @@ -208,7 +221,26 @@
+
+                    
+                
+                    
+                         intuitive user experience. The application will be a software module that receives
+
+                    
+                
+                    
+                         data from our processing module.
+
+                    
+                
+                    
+                         4. System Design
+
+                    
+                
+                    
+                        <span class="diff-removed">-4.1. Block Diagram and Data Flow
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+4.1. Functional Diagram Walkthrough
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+The system works as a closed-loop feedback system.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Step 1: Data Acquisition. The Input Simulation Module continuously generates
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+and streams data for video, audio, and environmental metrics.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Step 2: Local Processing. The data is streamed to the Edge Processing Unit. The
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+AI models run continuously to analyze the simulated video and audio feeds. For
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+example, the posture model tracks key skeletal points to determine the infant's
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+position, while the cry model analyzes sound frequencies.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Step 3: Alert Triggering. When a predetermined condition is met (e.g., the
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+posture model detects a face-down position, the cry model classifies a "pain" cry,
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+or the object detection model finds a blanket covering the baby's face), an alert is
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+triggered within the software.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Step 4: Notification. The Edge Processing Unit sends a small data packet
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+containing the alert type and a timestamp via the Communication Module to the
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+Cloud Gateway.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Step 5: User Interaction. The Mobile Application receives the alert and notifies
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+the parent. The parent can then choose to view a live video feed, which is a
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+secure, encrypted stream requested directly from the Edge Processing Unit, not
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+from a permanent cloud storage.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+4.2. Block Diagram and Data Flow
+</span>
+                    
+                
+                    
+                         The system architecture can be visualized with the following key components and
+
+                    
+                
+                    
+                         their interactions:
+
+                    
+                
+                    
+                         1. Input Simulation Module: This module generates and streams simulated data for
+
+                    
+                
+                    
+                        @@ -232,26 +264,109 @@
+
+                    
+                
+                    
+                         6. Mobile Application (Software Simulation): The user's interface, which receives
+
+                    
+                
+                    
+                         real-time alerts and displays a live, compressed video stream (only upon user
+
+                    
+                
+                    
+                         request).
+
+                    
+                
+                    
+                        <span class="diff-removed">-4.2. Functional Diagram Walkthrough
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-The system works as a closed-loop feedback system.
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-● Step 1: Data Acquisition. The Input Simulation Module continuously generates
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-and streams data for video, audio, and environmental metrics.
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-● Step 2: Local Processing. The data is streamed to the Edge Processing Unit. The
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-AI models run continuously to analyze the simulated video and audio feeds. For
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-example, the posture model tracks key skeletal points to determine the infant's
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-position, while the cry model analyzes sound frequencies.
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-● Step 3: Alert Triggering. When a predetermined condition is met (e.g., the
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-posture model detects a face-down position, the cry model classifies a "pain" cry,
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-or the object detection model finds a blanket covering the baby's face), an alert is
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-triggered within the software.
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-● Step 4: Notification. The Edge Processing Unit sends a small data packet
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-containing the alert type and a timestamp via the Communication Module to the
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-Cloud Gateway.
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-● Step 5: User Interaction. The Mobile Application receives the alert and notifies
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-the parent. The parent can then choose to view a live video feed, which is a
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-secure, encrypted stream requested directly from the Edge Processing Unit, not
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-from a permanent cloud storage.
+</span>
+                    
+                
+                    
+                        <span class="diff-removed">-5. References
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5. Implementation
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+The prototype development has progressed significantly, with a functional local
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+simulation demonstrating the core features.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.1. Tech Stack and Environment
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Core Language: Python 3.9+
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● AI Frameworks: PyTorch, Ultralytics
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Video Processing: OpenCV
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● UI Simulation: Streamlit
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Backend Simulation: FastAPI
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.2. Module 1: Input Simulation (Streamlit UI)
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● An interactive interface was built to upload video files or select from
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+pre-recorded scenarios.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Uses OpenCV's VideoCapture to read the video and stream individual frames to
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+the AI core for
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● VideoCapture to stream frames to the AI core for real-time analysis.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.3. Module 2: AI Model Hub
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● A central Python script loads all AI models into memory at startup to minimize
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+latency.It processes each video frame through two parallel detection models:
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Object Detection (YOLOe): Scans for hazardous items in the cradle. Analyzes
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+facial features to identify and classify cries.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Posture Monitoring (YOLOv11): Tracks the infant's sleeping position for safety
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+risks.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Generates a specific alert if any of the conditions
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+5.4. Module 3: Communication & Backend
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● When an alert is triggered, a Python function packages the event data (e.g., alert
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+type, timestamp) into a JSON object.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● This JSON object is sent via an HTTP POST request to our simulated backend.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● The FastAPI server receives the alert and logs it, simulating a notification being
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+sent to the mobile application
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6. Preliminary Results & Analysis
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+The YOLOv11n model was trained on a custom dataset sourced from Roboflow and
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+annotated for various infant postures and positions. The model was trained on a Tesla
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+T4 GPU in a Google Colab environment.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6.1. Quantitative Results
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+The model's performance on the validation set of 452 images demonstrates high
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+accuracy and efficiency.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+Metric Value
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+Precision (P) 0.778
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+Recall (R) 0.836
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+mAP@.50 0.873
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+mAP@.50-.95 0.601
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+Table: Model performance metrics on the validation dataset.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6.2. Performance Analysis
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Inference Speed: The model achieves an impressive inference time of just
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+10.4ms per image on a Tesla T4 GPU, making it highly suitable for real-time
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+video processing.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Accuracy: A mAP@.50 of 0.873 indicates that the model is highly effective at
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+correctly identifying and localizing different classes like 'baby', 'face', and 'nose'
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+with high confidence. The model shows particularly strong performance on the
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+'baby' (0.986 mAP50) and 'nose' (0.979 mAP50) classes.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Training results,
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+6.3. Qualitative Analysis (Confusion Matrix)
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+The confusion matrix provides deeper insights into the model's classification
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+performance.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Strengths: The model shows excellent performance in correctly identifying the
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+'baby' class (331 true positives) and the 'nose' class (311 true positives).
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Areas for Improvement: There is some minor confusion between the 'back' and
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+'baby' classes (15 instances) and 'back' and 'background' (11 instances). This
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+suggests that further training with more diverse examples of the baby's back
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+could improve model distinction.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+●
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● P1-Curve
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● F1-Curve :
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● PR-Curve :
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● R-Curve :
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+7. Challenges and solutions
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+During the development phase of the prototype, several significant technical challenges were
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+encountered. Each of these challenges was meticulously identified, analyzed, and subsequently
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+addressed with targeted solutions to enhance the prototype's overall performance, stability, and
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+reliability.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+A primary hurdle encountered was Data Inconsistency and Overfitting. Initially, the model's
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+performance was severely hampered by inconsistent annotations within the dataset, leading to
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+a lack of robustness. Furthermore, the model exhibited a tendency to overfit the training data,
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+resulting in poor generalization to new, unseen data. To counteract these issues, a
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+multi-pronged approach was adopted. This involved a rigorous and meticulous re-annotation of
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+the entire dataset to ensure uniformity and accuracy of the labels. Concurrently, data
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+augmentation techniques were extensively applied to artificially expand the dataset's diversity,
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+thereby exposing the model to a wider range of variations and improving its generalization
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+capabilities. Finally, a thorough process of tuning model hyperparameters was undertaken,
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+systematically optimizing various parameters to achieve the best possible balance between
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+model complexity and performance, mitigating overfitting while maximizing predictive accuracy.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+Finally, ensuring seamless communication was paramount, leading to the challenge of Stream
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+Connectivity. Issues were identified concerning the stable and reliable connection of the video
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+stream originating from the user interface (UI) to the artificial intelligence (AI) backend. These
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+connectivity problems could lead to interruptions in data flow, impacting the prototype's
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+functionality. Through dedicated troubleshooting and refinement of the network protocols and
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+communication mechanisms, these issues were successfully resolved. This ensured a smooth
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+and uninterrupted data flow from the UI to the AI backend, which was essential for the
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+successful demonstration and operation of the prototype.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+8. Work to be Completed
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+The project is on track, with the next phase focusing on developing a minimum viable product
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+(MVP).
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Remaining Tasks:
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+○ Develop the React Native application UI.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+○ Implement an analytics dashboard for monitoring.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+○ Integrate Spotify API for playing lullabies.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+○ Set up push notifications via services like Twilio.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+○ Connect a database and set up user authentication with Supabase.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+○ Containerize the entire application using Docker for portability.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+● Project Timeline: The project will follow the updated Gantt chart, with cloud setup and
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+app UI development as the next immediate priorities.
+</span>
+                    
+                
+                    
+                        <span class="diff-added">+9. References
+</span>
+                    
+                
+                    
+                         1. "Infant Crying Detection in Real-World Environments" (2022, IEEE ICASSP).
+
+                    
+                
+                    
+                         2. "Deep Learning for Infant Cry Recognition" (2022, MDPI).
+
+                    
+                
+                    
+                         3. "Infant Cry Signal Diagnostic System Using Deep Learning and Fused Features"
+
+                    
+                
+            </pre>
+        
+    </div>
+
+    <div class="section">
+        <h2>Table Differences</h2>
+        
+            
+                <h3>Page page_3</h3>
+                
+                
+                
+                
+                    <p>No table differences on this page.</p>
+                
+            
+                <h3>Page page_4</h3>
+                
+                
+                
+                
+                    <p>No table differences on this page.</p>
+                
+            
+        
+    </div>
+</body>
+</html>

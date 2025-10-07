@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Comparison Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2, h3 { color: #333; }
+        .section { margin-bottom: 30px; padding: 15px; border: 1px solid #eee; border-radius: 5px; }
+        .diff-added { background-color: #e6ffe6; }
+        .diff-removed { background-color: #ffe6e6; }
+        .diff-changed { background-color: #e6e6ff; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        pre { background-color: #f4f4f4; padding: 10px; border-radius: 5px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>PDF Comparison Report</h1>
+
+    <div class="section">
+        <h2>Summary</h2>
+        <p><strong>Semantic Similarity:</strong> {{ "%.2f" | format(semantic_similarity) }}</p>
+    </div>
+
+    <div class="section">
+        <h2>Text Differences</h2>
+        {% if text_diffs %}
+            <pre>
+                {% for line in text_diffs %}
+                    {% if line.startswith('+') %}
+                        <span class="diff-added">{{ line }}</span>
+                    {% elif line.startswith('-') %}
+                        <span class="diff-removed">{{ line }}</span>
+                    {% else %}
+                        {{ line }}
+                    {% endif %}
+                {% endfor %}
+            </pre>
+        {% else %}
+            <p>No significant text differences found.</p>
+        {% endif %}
+    </div>
+
+    <div class="section">
+        <h2>Table Differences</h2>
+        {% if table_diffs %}
+            {% for page, diffs in table_diffs.items() %}
+                <h3>Page {{ page }}</h3>
+                {% if diffs.added %}
+                    <h4>Added Tables</h4>
+                    {% for table in diffs.added %}
+                        <div class="diff-added">
+                            {{ table | safe }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+                {% if diffs.removed %}
+                    <h4>Removed Tables</h4>
+                    {% for table in diffs.removed %}
+                        <div class="diff-removed">
+                            {{ table | safe }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+                {% if diffs.modified %}
+                    <h4>Modified Tables</h4>
+                    {% for table in diffs.modified %}
+                        <div class="diff-changed">
+                            {{ table | safe }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+                {% if not diffs.added and not diffs.removed and not diffs.modified %}
+                    <p>No table differences on this page.</p>
+                {% endif %}
+            {% endfor %}
+        {% else %}
+            <p>No table differences found.</p>
+        {% endif %}
+    </div>
+</body>
+</html>
